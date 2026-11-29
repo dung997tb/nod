@@ -31,6 +31,10 @@
 </p>
 
 <p align="center">
+  <sub><a href="README.md">Read in English</a></sub>
+</p>
+
+<p align="center">
   <sub><a href="#on-your-machine">Trên máy của bạn</a> · <a href="#hard-ones">Việc khó</a> · <a href="#memory">Trí nhớ</a> · <a href="#your-rules">Luật của bạn</a> · <a href="#benchmarks">Đo lường</a> · <a href="#under-the-hood">Bên trong hệ thống</a> · <a href="#next-on-the-list">Sắp tới</a> · <a href="#straight-answers">Giải đáp</a> · <a href="#get-nod">Tải Nod</a> · <a href="#build-with-us">Cùng xây dựng</a></sub>
 </p>
 
